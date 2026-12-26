@@ -607,7 +607,16 @@ export default function App() {
 
       <footer className="site-footer">
         <span>Refract — twelve hand-built puzzles of light and mirrors.</span>
-        <span>Progress is saved in this browser.</span>
+        <span>
+          Developer: <strong>Hasinur</strong> · X:{" "}
+          <a href="https://x.com/hasinur1995" target="_blank" rel="noreferrer noopener">
+            @hasinur1995
+          </a>{" "}
+          · GitHub:{" "}
+          <a href="https://github.com/hrk1415" target="_blank" rel="noreferrer noopener">
+            github.com/hrk1415
+          </a>
+        </span>
       </footer>
     </div>
   );
